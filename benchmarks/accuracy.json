@@ -1,0 +1,47 @@
+{
+  "yolo11n.pt": {
+    "native_map50": 0.4587,
+    "tiled_map50": 0.2113,
+    "retention": 0.461
+  },
+  "yolo11m.pt": {
+    "native_map50": 0.657,
+    "tiled_map50": 0.3784,
+    "retention": 0.576
+  },
+  "yolo11x.pt": {
+    "native_map50": 0.7123,
+    "tiled_map50": 0.414,
+    "retention": 0.581
+  },
+  "yolo11n.onnx": {
+    "native_map50": 0.4589,
+    "tiled_map50": 0.1949,
+    "retention": 0.425
+  },
+  "320n.onnx": {
+    "native_map50": 0.0,
+    "tiled_map50": 0.0,
+    "retention": null
+  },
+  "rtdetr-l.pt": {
+    "native_map50": 0.8113,
+    "tiled_map50": 0.4817,
+    "retention": 0.594
+  },
+  "yolox_l.onnx": {
+    "native_map50": 0.0,
+    "tiled_map50": 0.0,
+    "retention": null
+  },
+  "yolo11m-seg.pt": {
+    "native_map50": 0.657,
+    "tiled_map50": 0.3784,
+    "retention": 0.576
+  },
+  "yolo11n-seg.pt": {
+    "native_map50": 0.476,
+    "tiled_map50": 0.2259,
+    "retention": 0.474
+  }
+}

@@ -1,0 +1,3051 @@
+{
+  "320n.onnx": {
+    "cuda": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 130.9,
+          "infer_fps": 134.9,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 2.1,
+          "gpu_util_peak": 7.0,
+          "ram_peak_mb": 883.1
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 142.0,
+          "infer_fps": 153.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 5.0,
+          "gpu_util_peak": 8.0,
+          "ram_peak_mb": 2340.0
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 128.3,
+          "infer_fps": 150.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 4.2,
+          "gpu_util_peak": 8.0,
+          "ram_peak_mb": 4316.4
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 142.0,
+        "infer_fps": 153.8,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 5.0,
+        "gpu_util_peak": 8.0,
+        "ram_peak_mb": 2340.0
+      }
+    },
+    "cpu": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 145.6,
+          "infer_fps": 158.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 798.2
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 128.5,
+          "infer_fps": 181.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2061.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 112.6,
+          "infer_fps": 157.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4026.3
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 145.6,
+        "infer_fps": 158.7,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 798.2
+      }
+    }
+  },
+  "densepose_r50_fpn_dl.torchscript": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [],
+      "best": null,
+      "error": "RuntimeError: The following operation failed in the TorchScript interpreter.\nTraceback of TorchScript, serialized code (most recent call last):\n  File \"code/__torch__/detectron2/export/flatten.py\", line 12, in forw"
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [],
+      "best": null,
+      "error": "RuntimeError: The following operation failed in the TorchScript interpreter.\nTraceback of TorchScript, serialized code (most recent call last):\n  File \"code/__torch__/detectron2/export/flatten.py\", line 12, in forw"
+    }
+  },
+  "depth_anything_v2_small_hf": {
+    "cuda": {
+      "backend": "depth",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 57.1,
+          "infer_fps": 57.9,
+          "peak_gpu_mb": 168.7,
+          "gpu_util_mean": 24.6,
+          "gpu_util_peak": 51.0,
+          "ram_peak_mb": 1581.9
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 128,
+          "e2e_fps": 121.6,
+          "infer_fps": 132.1,
+          "peak_gpu_mb": 1168.9,
+          "gpu_util_mean": 63.6,
+          "gpu_util_peak": 92.0,
+          "ram_peak_mb": 1855.0
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 32,
+        "imgsz": 288,
+        "frames_per_pass": 32,
+        "frames": 128,
+        "e2e_fps": 121.6,
+        "infer_fps": 132.1,
+        "peak_gpu_mb": 1168.9,
+        "gpu_util_mean": 63.6,
+        "gpu_util_peak": 92.0,
+        "ram_peak_mb": 1855.0
+      }
+    },
+    "cpu": {
+      "backend": "depth",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 4.3,
+          "infer_fps": 4.3,
+          "peak_gpu_mb": 51.6,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1216.7
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 4.3,
+        "infer_fps": 4.3,
+        "peak_gpu_mb": 51.6,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1216.7
+      }
+    }
+  },
+  "dw-ll_ucoco_384.onnx": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 20.6,
+          "infer_fps": 20.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 1.6,
+          "gpu_util_peak": 4.0,
+          "ram_peak_mb": 1190.2
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 128,
+          "e2e_fps": 20.2,
+          "infer_fps": 20.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 2.4,
+          "gpu_util_peak": 5.0,
+          "ram_peak_mb": 2224.7
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 128,
+        "e2e_fps": 20.6,
+        "infer_fps": 20.7,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 1.6,
+        "gpu_util_peak": 4.0,
+        "ram_peak_mb": 1190.2
+      }
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 20.8,
+          "infer_fps": 21.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1161.2
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 24,
+          "e2e_fps": 18.6,
+          "infer_fps": 19.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2149.6
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 20.8,
+        "infer_fps": 21.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1161.2
+      }
+    }
+  },
+  "dw-mm_ucoco.onnx": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 76.6,
+          "infer_fps": 78.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 4.0,
+          "gpu_util_peak": 12.0,
+          "ram_peak_mb": 1043.6
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 128,
+          "e2e_fps": 80.1,
+          "infer_fps": 84.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 1.7,
+          "gpu_util_peak": 3.0,
+          "ram_peak_mb": 1433.6
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 32,
+        "imgsz": 288,
+        "frames_per_pass": 32,
+        "frames": 128,
+        "e2e_fps": 80.1,
+        "infer_fps": 84.0,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 1.7,
+        "gpu_util_peak": 3.0,
+        "ram_peak_mb": 1433.6
+      }
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 76.7,
+          "infer_fps": 82.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 973.5
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 24,
+          "e2e_fps": 70.7,
+          "infer_fps": 87.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1369.8
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 76.7,
+        "infer_fps": 82.7,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 973.5
+      }
+    }
+  },
+  "dw-ss_ucoco.onnx": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 144.1,
+          "infer_fps": 149.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 4.4,
+          "gpu_util_peak": 8.0,
+          "ram_peak_mb": 947.6
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 128,
+          "e2e_fps": 169.3,
+          "infer_fps": 186.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 0.8,
+          "gpu_util_peak": 1.0,
+          "ram_peak_mb": 1217.6
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 32,
+        "imgsz": 288,
+        "frames_per_pass": 32,
+        "frames": 128,
+        "e2e_fps": 169.3,
+        "infer_fps": 186.5,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 0.8,
+        "gpu_util_peak": 1.0,
+        "ram_peak_mb": 1217.6
+      }
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 154.4,
+          "infer_fps": 179.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 933.3
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 24,
+          "e2e_fps": 130.6,
+          "infer_fps": 197.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1143.8
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 154.4,
+        "infer_fps": 179.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 933.3
+      }
+    }
+  },
+  "FastSAM-s.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 56.4,
+          "infer_fps": 57.5,
+          "peak_gpu_mb": 71.5,
+          "gpu_util_mean": 28.0,
+          "gpu_util_peak": 50.0,
+          "ram_peak_mb": 1988.0
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 308.0,
+          "infer_fps": 493.5,
+          "peak_gpu_mb": 1187.3,
+          "gpu_util_mean": 21.0,
+          "gpu_util_peak": 53.0,
+          "ram_peak_mb": 2118.6
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 243.2,
+          "infer_fps": 514.0,
+          "peak_gpu_mb": 3274.6,
+          "gpu_util_mean": 18.1,
+          "gpu_util_peak": 58.0,
+          "ram_peak_mb": 2229.7
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 308.0,
+        "infer_fps": 493.5,
+        "peak_gpu_mb": 1187.3,
+        "gpu_util_mean": 21.0,
+        "gpu_util_peak": 53.0,
+        "ram_peak_mb": 2118.6
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 23.9,
+          "infer_fps": 24.3,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1011.3
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 42.6,
+          "infer_fps": 47.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2312.3
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 38.6,
+          "infer_fps": 43.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4522.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 42.6,
+        "infer_fps": 47.8,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 2312.3
+      }
+    }
+  },
+  "FastSAM-x.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 46.8,
+          "infer_fps": 47.4,
+          "peak_gpu_mb": 293.5,
+          "gpu_util_mean": 31.2,
+          "gpu_util_peak": 44.0,
+          "ram_peak_mb": 2214.1
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 220.4,
+          "infer_fps": 265.4,
+          "peak_gpu_mb": 1802.7,
+          "gpu_util_mean": 52.0,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2390.7
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 183.7,
+          "infer_fps": 253.4,
+          "peak_gpu_mb": 3828.6,
+          "gpu_util_mean": 58.6,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2558.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 220.4,
+        "infer_fps": 265.4,
+        "peak_gpu_mb": 1802.7,
+        "gpu_util_mean": 52.0,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2390.7
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 4.6,
+          "infer_fps": 4.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1559.8
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 4.6,
+        "infer_fps": 4.6,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1559.8
+      }
+    }
+  },
+  "insightface": {
+    "cuda": {
+      "backend": "insightface",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 62.1,
+          "infer_fps": 63.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 3.1,
+          "gpu_util_peak": 9.0,
+          "ram_peak_mb": 911.5
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 70.5,
+          "infer_fps": 73.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 2.2,
+          "gpu_util_peak": 7.0,
+          "ram_peak_mb": 1047.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 69.2,
+          "infer_fps": 75.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 2.1,
+          "gpu_util_peak": 7.0,
+          "ram_peak_mb": 1264.9
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 70.5,
+        "infer_fps": 73.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 2.2,
+        "gpu_util_peak": 7.0,
+        "ram_peak_mb": 1047.2
+      }
+    },
+    "cpu": {
+      "backend": "insightface",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 61.8,
+          "infer_fps": 64.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 820.8
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 62.0,
+          "infer_fps": 73.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 870.1
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 58.9,
+          "infer_fps": 68.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 979.0
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 62.0,
+        "infer_fps": 73.1,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 870.1
+      }
+    }
+  },
+  "nlf_l_multi_0.2.2.torchscript": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [],
+      "best": null,
+      "error": "AttributeError: 'RecursiveScriptModule' object has no attribute 'forward'"
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [],
+      "best": null,
+      "error": "AttributeError: 'RecursiveScriptModule' object has no attribute 'forward'"
+    }
+  },
+  "nlf_s_multi_0.2.2.torchscript": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [],
+      "best": null,
+      "error": "AttributeError: 'RecursiveScriptModule' object has no attribute 'forward'"
+    },
+    "cpu": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [],
+      "best": null,
+      "error": "AttributeError: 'RecursiveScriptModule' object has no attribute 'forward'"
+    }
+  },
+  "omniparser_icon_detect.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 56.2,
+          "infer_fps": 56.9,
+          "peak_gpu_mb": 83.7,
+          "gpu_util_mean": 26.7,
+          "gpu_util_peak": 49.0,
+          "ram_peak_mb": 2060.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 250.1,
+          "infer_fps": 359.6,
+          "peak_gpu_mb": 683.9,
+          "gpu_util_mean": 20.5,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2164.5
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 220.5,
+          "infer_fps": 353.4,
+          "peak_gpu_mb": 1329.2,
+          "gpu_util_mean": 16.1,
+          "gpu_util_peak": 81.0,
+          "ram_peak_mb": 2344.4
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 250.1,
+        "infer_fps": 359.6,
+        "peak_gpu_mb": 683.9,
+        "gpu_util_mean": 20.5,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2164.5
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 15.1,
+          "infer_fps": 15.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1125.6
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 26.0,
+          "infer_fps": 28.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4032.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 23.9,
+          "infer_fps": 26.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 6335.7
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 26.0,
+        "infer_fps": 28.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 4032.4
+      }
+    }
+  },
+  "pixai/model.onnx": {
+    "cuda": {
+      "backend": "tagger",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 0.4,
+          "infer_fps": 0.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 2.1,
+          "gpu_util_peak": 19.0,
+          "ram_peak_mb": 3529.4
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 128,
+        "e2e_fps": 0.4,
+        "infer_fps": 0.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 2.1,
+        "gpu_util_peak": 19.0,
+        "ram_peak_mb": 3529.4
+      }
+    },
+    "cpu": {
+      "backend": "tagger",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 0.4,
+          "infer_fps": 0.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 3495.4
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 0.4,
+        "infer_fps": 0.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 3495.4
+      }
+    }
+  },
+  "rtdetr-l.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 26.2,
+          "infer_fps": 26.4,
+          "peak_gpu_mb": 131.5,
+          "gpu_util_mean": 30.0,
+          "gpu_util_peak": 56.0,
+          "ram_peak_mb": 2210.5
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 222.5,
+          "infer_fps": 271.0,
+          "peak_gpu_mb": 1267.7,
+          "gpu_util_mean": 51.2,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2408.3
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 181.0,
+          "infer_fps": 270.7,
+          "peak_gpu_mb": 2577.8,
+          "gpu_util_mean": 33.9,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2540.1
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 222.5,
+        "infer_fps": 271.0,
+        "peak_gpu_mb": 1267.7,
+        "gpu_util_mean": 51.2,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2408.3
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 4.0,
+          "infer_fps": 4.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1276.8
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 4.0,
+        "infer_fps": 4.0,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1276.8
+      }
+    }
+  },
+  "sapiens_0.3b_goliath_best_goliath_mIoU_7673_epoch_194_torchscript.pt2": {
+    "cuda": {
+      "backend": "torchscript",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 3.2,
+          "infer_fps": 3.2,
+          "peak_gpu_mb": 2150.8,
+          "gpu_util_mean": 92.7,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 1343.8
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 128,
+        "e2e_fps": 3.2,
+        "infer_fps": 3.2,
+        "peak_gpu_mb": 2150.8,
+        "gpu_util_mean": 92.7,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 1343.8
+      }
+    },
+    "cpu": {
+      "error": "timeout (>360s) \u2014 too slow on cpu"
+    }
+  },
+  "wd-eva02/model.onnx": {
+    "cuda": {
+      "backend": "tagger",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 0.4,
+          "infer_fps": 0.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 5.9,
+          "gpu_util_peak": 62.0,
+          "ram_peak_mb": 3495.4
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 128,
+        "e2e_fps": 0.4,
+        "infer_fps": 0.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 5.9,
+        "gpu_util_peak": 62.0,
+        "ram_peak_mb": 3495.4
+      }
+    },
+    "cpu": {
+      "backend": "tagger",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 0.4,
+          "infer_fps": 0.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 3465.6
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 24,
+        "e2e_fps": 0.4,
+        "infer_fps": 0.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 3465.6
+      }
+    }
+  },
+  "yolo11m-pose.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 47.4,
+          "infer_fps": 47.9,
+          "peak_gpu_mb": 86.2,
+          "gpu_util_mean": 24.2,
+          "gpu_util_peak": 52.0,
+          "ram_peak_mb": 2041.3
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 223.3,
+          "infer_fps": 348.5,
+          "peak_gpu_mb": 645.9,
+          "gpu_util_mean": 24.4,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2132.9
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 188.4,
+          "infer_fps": 318.3,
+          "peak_gpu_mb": 1372.9,
+          "gpu_util_mean": 32.2,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2302.3
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 223.3,
+        "infer_fps": 348.5,
+        "peak_gpu_mb": 645.9,
+        "gpu_util_mean": 24.4,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2132.9
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 11.5,
+          "infer_fps": 11.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1129.2
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 21.2,
+          "infer_fps": 23.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 3917.9
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 19.8,
+          "infer_fps": 22.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 5506.6
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 21.2,
+        "infer_fps": 23.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 3917.9
+      }
+    }
+  },
+  "yolo11m-seg.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 42.9,
+          "infer_fps": 43.4,
+          "peak_gpu_mb": 95.7,
+          "gpu_util_mean": 28.7,
+          "gpu_util_peak": 60.0,
+          "ram_peak_mb": 2040.9
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 189.2,
+          "infer_fps": 268.4,
+          "peak_gpu_mb": 1185.5,
+          "gpu_util_mean": 25.2,
+          "gpu_util_peak": 74.0,
+          "ram_peak_mb": 2220.3
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 155.3,
+          "infer_fps": 249.6,
+          "peak_gpu_mb": 2388.4,
+          "gpu_util_mean": 17.4,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2393.9
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 189.2,
+        "infer_fps": 268.4,
+        "peak_gpu_mb": 1185.5,
+        "gpu_util_mean": 25.2,
+        "gpu_util_peak": 74.0,
+        "ram_peak_mb": 2220.3
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 8.5,
+          "infer_fps": 8.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1135.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 15.8,
+          "infer_fps": 16.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4459.9
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 15.2,
+          "infer_fps": 16.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 6549.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 15.8,
+        "infer_fps": 16.8,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 4459.9
+      }
+    }
+  },
+  "yolo11m.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 54.1,
+          "infer_fps": 54.8,
+          "peak_gpu_mb": 83.7,
+          "gpu_util_mean": 26.4,
+          "gpu_util_peak": 58.0,
+          "ram_peak_mb": 2037.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 231.3,
+          "infer_fps": 354.8,
+          "peak_gpu_mb": 684.0,
+          "gpu_util_mean": 14.8,
+          "gpu_util_peak": 75.0,
+          "ram_peak_mb": 2119.7
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 171.6,
+          "infer_fps": 304.4,
+          "peak_gpu_mb": 1329.3,
+          "gpu_util_mean": 32.8,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2364.7
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 231.3,
+        "infer_fps": 354.8,
+        "peak_gpu_mb": 684.0,
+        "gpu_util_mean": 14.8,
+        "gpu_util_peak": 75.0,
+        "ram_peak_mb": 2119.7
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 13.1,
+          "infer_fps": 13.3,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1129.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 22.7,
+          "infer_fps": 24.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4025.8
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 21.3,
+          "infer_fps": 23.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 6321.4
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 22.7,
+        "infer_fps": 24.6,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 4025.8
+      }
+    }
+  },
+  "yolo11n-cls.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "whole",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 128,
+          "e2e_fps": 80.8,
+          "infer_fps": 82.3,
+          "peak_gpu_mb": 41.7,
+          "gpu_util_mean": 6.9,
+          "gpu_util_peak": 24.0,
+          "ram_peak_mb": 1706.5
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 128,
+          "e2e_fps": 207.4,
+          "infer_fps": 246.7,
+          "peak_gpu_mb": 123.0,
+          "gpu_util_mean": 18.4,
+          "gpu_util_peak": 26.0,
+          "ram_peak_mb": 1869.5
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 32,
+        "imgsz": 288,
+        "frames_per_pass": 32,
+        "frames": 128,
+        "e2e_fps": 207.4,
+        "infer_fps": 246.7,
+        "peak_gpu_mb": 123.0,
+        "gpu_util_mean": 18.4,
+        "gpu_util_peak": 26.0,
+        "ram_peak_mb": 1869.5
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "whole",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 24,
+          "e2e_fps": 47.3,
+          "infer_fps": 50.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 926.6
+        },
+        {
+          "grid": 1,
+          "batch": 32,
+          "imgsz": 288,
+          "frames_per_pass": 32,
+          "frames": 24,
+          "e2e_fps": 74.8,
+          "infer_fps": 111.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1158.3
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 32,
+        "imgsz": 288,
+        "frames_per_pass": 32,
+        "frames": 24,
+        "e2e_fps": 74.8,
+        "infer_fps": 111.8,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1158.3
+      }
+    }
+  },
+  "yolo11n-obb.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 41.1,
+          "infer_fps": 41.8,
+          "peak_gpu_mb": 49.2,
+          "gpu_util_mean": 28.9,
+          "gpu_util_peak": 47.0,
+          "ram_peak_mb": 2014.5
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 175.1,
+          "infer_fps": 258.5,
+          "peak_gpu_mb": 211.7,
+          "gpu_util_mean": 15.3,
+          "gpu_util_peak": 74.0,
+          "ram_peak_mb": 2190.0
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 166.2,
+          "infer_fps": 277.0,
+          "peak_gpu_mb": 414.5,
+          "gpu_util_mean": 10.6,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2372.8
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 175.1,
+        "infer_fps": 258.5,
+        "peak_gpu_mb": 211.7,
+        "gpu_util_mean": 15.3,
+        "gpu_util_peak": 74.0,
+        "ram_peak_mb": 2190.0
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 34.6,
+          "infer_fps": 35.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 923.1
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 76.2,
+          "infer_fps": 113.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1645.0
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 73.8,
+          "infer_fps": 113.9,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2635.9
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 76.2,
+        "infer_fps": 113.8,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1645.0
+      }
+    }
+  },
+  "yolo11n-pose.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 45.9,
+          "infer_fps": 46.5,
+          "peak_gpu_mb": 42.4,
+          "gpu_util_mean": 25.9,
+          "gpu_util_peak": 43.0,
+          "ram_peak_mb": 1934.3
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 170.0,
+          "infer_fps": 268.5,
+          "peak_gpu_mb": 212.6,
+          "gpu_util_mean": 15.3,
+          "gpu_util_peak": 96.0,
+          "ram_peak_mb": 2123.7
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 165.0,
+          "infer_fps": 307.0,
+          "peak_gpu_mb": 418.5,
+          "gpu_util_mean": 12.7,
+          "gpu_util_peak": 76.0,
+          "ram_peak_mb": 2330.6
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 170.0,
+        "infer_fps": 268.5,
+        "peak_gpu_mb": 212.6,
+        "gpu_util_mean": 15.3,
+        "gpu_util_peak": 96.0,
+        "ram_peak_mb": 2123.7
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 33.5,
+          "infer_fps": 34.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 930.7
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 81.4,
+          "infer_fps": 125.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1642.5
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 75.5,
+          "infer_fps": 110.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2593.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 81.4,
+        "infer_fps": 125.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1642.5
+      }
+    }
+  },
+  "yolo11n-seg.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 43.3,
+          "infer_fps": 43.9,
+          "peak_gpu_mb": 44.4,
+          "gpu_util_mean": 27.4,
+          "gpu_util_peak": 48.0,
+          "ram_peak_mb": 1950.5
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 155.0,
+          "infer_fps": 243.1,
+          "peak_gpu_mb": 461.2,
+          "gpu_util_mean": 7.5,
+          "gpu_util_peak": 39.0,
+          "ram_peak_mb": 2139.9
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 148.5,
+          "infer_fps": 260.0,
+          "peak_gpu_mb": 966.3,
+          "gpu_util_mean": 10.0,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2320.7
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 155.0,
+        "infer_fps": 243.1,
+        "peak_gpu_mb": 461.2,
+        "gpu_util_mean": 7.5,
+        "gpu_util_peak": 39.0,
+        "ram_peak_mb": 2139.9
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 30.0,
+          "infer_fps": 30.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 932.7
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 71.0,
+          "infer_fps": 102.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1755.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 70.5,
+          "infer_fps": 97.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2717.2
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 71.0,
+        "infer_fps": 102.0,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1755.4
+      }
+    }
+  },
+  "yolo11n.onnx": {
+    "cuda": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 78.8,
+          "infer_fps": 81.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 5.5,
+          "gpu_util_peak": 18.0,
+          "ram_peak_mb": 893.2
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 101.5,
+          "infer_fps": 110.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 9.7,
+          "gpu_util_peak": 22.0,
+          "ram_peak_mb": 2694.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 89.0,
+          "infer_fps": 103.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 7.3,
+          "gpu_util_peak": 18.0,
+          "ram_peak_mb": 5222.3
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 101.5,
+        "infer_fps": 110.1,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 9.7,
+        "gpu_util_peak": 22.0,
+        "ram_peak_mb": 2694.2
+      }
+    },
+    "cpu": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 92.9,
+          "infer_fps": 100.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 808.7
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 93.4,
+          "infer_fps": 132.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2516.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 82.5,
+          "infer_fps": 112.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 5075.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 93.4,
+        "infer_fps": 132.0,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 2516.4
+      }
+    }
+  },
+  "yolo11n.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 62.4,
+          "infer_fps": 63.3,
+          "peak_gpu_mb": 41.2,
+          "gpu_util_mean": 24.2,
+          "gpu_util_peak": 74.0,
+          "ram_peak_mb": 1870.9
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 186.1,
+          "infer_fps": 308.6,
+          "peak_gpu_mb": 212.1,
+          "gpu_util_mean": 14.4,
+          "gpu_util_peak": 73.0,
+          "ram_peak_mb": 2057.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 174.2,
+          "infer_fps": 306.8,
+          "peak_gpu_mb": 418.0,
+          "gpu_util_mean": 8.2,
+          "gpu_util_peak": 51.0,
+          "ram_peak_mb": 2268.0
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 186.1,
+        "infer_fps": 308.6,
+        "peak_gpu_mb": 212.1,
+        "gpu_util_mean": 14.4,
+        "gpu_util_peak": 73.0,
+        "ram_peak_mb": 2057.2
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 43.8,
+          "infer_fps": 45.5,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 926.7
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 94.1,
+          "infer_fps": 146.9,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1700.6
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 92.9,
+          "infer_fps": 140.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2671.6
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 94.1,
+        "infer_fps": 146.9,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1700.6
+      }
+    }
+  },
+  "yolo11x-pose.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 33.0,
+          "infer_fps": 33.2,
+          "peak_gpu_mb": 244.3,
+          "gpu_util_mean": 29.6,
+          "gpu_util_peak": 54.0,
+          "ram_peak_mb": 2293.8
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 190.8,
+          "infer_fps": 243.7,
+          "peak_gpu_mb": 1241.8,
+          "gpu_util_mean": 25.1,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2420.3
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 148.9,
+          "infer_fps": 224.6,
+          "peak_gpu_mb": 2401.3,
+          "gpu_util_mean": 40.0,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2561.4
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 190.8,
+        "infer_fps": 243.7,
+        "peak_gpu_mb": 1241.8,
+        "gpu_util_mean": 25.1,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2420.3
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 4.7,
+          "infer_fps": 4.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1457.0
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 4.7,
+        "infer_fps": 4.7,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1457.0
+      }
+    }
+  },
+  "yolo11x.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 32.1,
+          "infer_fps": 32.4,
+          "peak_gpu_mb": 236.9,
+          "gpu_util_mean": 28.6,
+          "gpu_util_peak": 83.0,
+          "ram_peak_mb": 2254.8
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 183.5,
+          "infer_fps": 246.0,
+          "peak_gpu_mb": 1238.2,
+          "gpu_util_mean": 34.6,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2370.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 163.9,
+          "infer_fps": 232.0,
+          "peak_gpu_mb": 2397.0,
+          "gpu_util_mean": 38.4,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2571.3
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 183.5,
+        "infer_fps": 246.0,
+        "peak_gpu_mb": 1238.2,
+        "gpu_util_mean": 34.6,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2370.2
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 5.2,
+          "infer_fps": 5.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1449.3
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 5.2,
+        "infer_fps": 5.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1449.3
+      }
+    }
+  },
+  "yoloe-11s-seg.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 43.6,
+          "infer_fps": 44.1,
+          "peak_gpu_mb": 69.8,
+          "gpu_util_mean": 28.5,
+          "gpu_util_peak": 46.0,
+          "ram_peak_mb": 2128.7
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 176.8,
+          "infer_fps": 317.1,
+          "peak_gpu_mb": 652.3,
+          "gpu_util_mean": 17.6,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2260.7
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 159.7,
+          "infer_fps": 289.3,
+          "peak_gpu_mb": 1316.3,
+          "gpu_util_mean": 14.9,
+          "gpu_util_peak": 96.0,
+          "ram_peak_mb": 2496.8
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 176.8,
+        "infer_fps": 317.1,
+        "peak_gpu_mb": 652.3,
+        "gpu_util_mean": 17.6,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2260.7
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 18.8,
+          "infer_fps": 19.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1041.2
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 36.3,
+          "infer_fps": 42.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2608.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 33.9,
+          "infer_fps": 38.8,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 4422.7
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 36.3,
+        "infer_fps": 42.1,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 2608.2
+      }
+    }
+  },
+  "yolov12l-face.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 23.8,
+          "infer_fps": 23.9,
+          "peak_gpu_mb": 107.6,
+          "gpu_util_mean": 28.6,
+          "gpu_util_peak": 47.0,
+          "ram_peak_mb": 2097.3
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 190.2,
+          "infer_fps": 268.1,
+          "peak_gpu_mb": 769.9,
+          "gpu_util_mean": 24.4,
+          "gpu_util_peak": 85.0,
+          "ram_peak_mb": 2125.6
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 156.0,
+          "infer_fps": 240.8,
+          "peak_gpu_mb": 1590.2,
+          "gpu_util_mean": 26.4,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2369.8
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 190.2,
+        "infer_fps": 268.1,
+        "peak_gpu_mb": 769.9,
+        "gpu_util_mean": 24.4,
+        "gpu_util_peak": 85.0,
+        "ram_peak_mb": 2125.6
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 7.9,
+          "infer_fps": 7.9,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1176.1
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 16.1,
+          "infer_fps": 17.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 3945.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 14.1,
+          "infer_fps": 15.0,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 6719.3
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 16.1,
+        "infer_fps": 17.2,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 3945.4
+      }
+    }
+  },
+  "yolov12m-face.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 39.3,
+          "infer_fps": 39.7,
+          "peak_gpu_mb": 83.7,
+          "gpu_util_mean": 27.8,
+          "gpu_util_peak": 50.0,
+          "ram_peak_mb": 2012.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 197.7,
+          "infer_fps": 304.4,
+          "peak_gpu_mb": 644.3,
+          "gpu_util_mean": 23.0,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2105.4
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 173.6,
+          "infer_fps": 288.5,
+          "peak_gpu_mb": 1367.5,
+          "gpu_util_mean": 19.4,
+          "gpu_util_peak": 100.0,
+          "ram_peak_mb": 2296.5
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 600,
+        "e2e_fps": 197.7,
+        "infer_fps": 304.4,
+        "peak_gpu_mb": 644.3,
+        "gpu_util_mean": 23.0,
+        "gpu_util_peak": 100.0,
+        "ram_peak_mb": 2105.4
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 11.3,
+          "infer_fps": 11.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1115.3
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 21.6,
+          "infer_fps": 23.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 3894.0
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 20.4,
+          "infer_fps": 22.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 6298.9
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 21.6,
+        "infer_fps": 23.6,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 3894.0
+      }
+    }
+  },
+  "yolov12n-face.pt": {
+    "cuda": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 35.0,
+          "infer_fps": 35.4,
+          "peak_gpu_mb": 41.0,
+          "gpu_util_mean": 24.5,
+          "gpu_util_peak": 75.0,
+          "ram_peak_mb": 1877.4
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 600,
+          "e2e_fps": 210.9,
+          "infer_fps": 442.3,
+          "peak_gpu_mb": 206.9,
+          "gpu_util_mean": 6.3,
+          "gpu_util_peak": 27.0,
+          "ram_peak_mb": 2053.2
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 600,
+          "e2e_fps": 234.7,
+          "infer_fps": 473.3,
+          "peak_gpu_mb": 412.8,
+          "gpu_util_mean": 13.0,
+          "gpu_util_peak": 99.0,
+          "ram_peak_mb": 2217.5
+        }
+      ],
+      "best": {
+        "grid": 9,
+        "batch": 32,
+        "imgsz": 800,
+        "frames_per_pass": 288,
+        "frames": 600,
+        "e2e_fps": 234.7,
+        "infer_fps": 473.3,
+        "peak_gpu_mb": 412.8,
+        "gpu_util_mean": 13.0,
+        "gpu_util_peak": 99.0,
+        "ram_peak_mb": 2217.5
+      }
+    },
+    "cpu": {
+      "backend": "ultralytics",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 33.3,
+          "infer_fps": 34.2,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 919.9
+        },
+        {
+          "grid": 4,
+          "batch": 32,
+          "imgsz": 544,
+          "frames_per_pass": 128,
+          "frames": 48,
+          "e2e_fps": 93.5,
+          "infer_fps": 139.4,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1609.8
+        },
+        {
+          "grid": 9,
+          "batch": 32,
+          "imgsz": 800,
+          "frames_per_pass": 288,
+          "frames": 48,
+          "e2e_fps": 89.6,
+          "infer_fps": 126.1,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 2632.2
+        }
+      ],
+      "best": {
+        "grid": 4,
+        "batch": 32,
+        "imgsz": 544,
+        "frames_per_pass": 128,
+        "frames": 48,
+        "e2e_fps": 93.5,
+        "infer_fps": 139.4,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1609.8
+      }
+    }
+  },
+  "yolox_l.onnx": {
+    "cuda": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cuda",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 600,
+          "e2e_fps": 2.6,
+          "infer_fps": 2.6,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": 4.9,
+          "gpu_util_peak": 37.0,
+          "ram_peak_mb": 1423.7
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 600,
+        "e2e_fps": 2.6,
+        "infer_fps": 2.6,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": 4.9,
+        "gpu_util_peak": 37.0,
+        "ram_peak_mb": 1423.7
+      }
+    },
+    "cpu": {
+      "backend": "onnx",
+      "output_kind": "boxes",
+      "device": "cpu",
+      "configs": [
+        {
+          "grid": 1,
+          "batch": 1,
+          "imgsz": 288,
+          "frames_per_pass": 1,
+          "frames": 48,
+          "e2e_fps": 2.7,
+          "infer_fps": 2.7,
+          "peak_gpu_mb": 0.0,
+          "gpu_util_mean": null,
+          "gpu_util_peak": null,
+          "ram_peak_mb": 1338.9
+        }
+      ],
+      "best": {
+        "grid": 1,
+        "batch": 1,
+        "imgsz": 288,
+        "frames_per_pass": 1,
+        "frames": 48,
+        "e2e_fps": 2.7,
+        "infer_fps": 2.7,
+        "peak_gpu_mb": 0.0,
+        "gpu_util_mean": null,
+        "gpu_util_peak": null,
+        "ram_peak_mb": 1338.9
+      }
+    }
+  }
+}

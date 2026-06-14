@@ -1,0 +1,90 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mosaix"
+version = "0.1.0"
+description = "Maximum-throughput video inference for YOLO and any vision model, via batched gutter-padded mosaic tiling."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+authors = [{ name = "mosaix contributors" }]
+keywords = [
+    "yolo", "object-detection", "video", "inference", "throughput",
+    "batch", "tiling", "mosaic", "ultralytics", "onnx", "computer-vision",
+    "gpu", "real-time", "acceleration",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+    "Topic :: Scientific/Engineering :: Image Recognition",
+    "Topic :: Multimedia :: Video",
+]
+dependencies = [
+    "numpy>=1.21",
+    "opencv-python>=4.5",
+]
+
+[project.optional-dependencies]
+ultralytics = ["ultralytics>=8.1"]
+onnx = ["onnxruntime-gpu>=1.15"]
+onnx-cpu = ["onnxruntime>=1.15"]
+depth = ["transformers>=4.40"]            # DepthAdapter (Depth-Anything-V2 etc.)
+face = ["insightface>=0.7", "onnxruntime-gpu>=1.15"]   # FaceAdapter (SCRFD)
+all = [
+    "ultralytics>=8.1", "onnxruntime-gpu>=1.15",
+    "transformers>=4.40", "insightface>=0.7",
+]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.4",
+    "build>=1.0",
+    "twine>=5.0",
+    "psutil>=5.9",      # benchmark harness GPU/RAM sampling
+]
+
+[project.urls]
+Homepage = "https://github.com/mosaix/mosaix"
+Documentation = "https://github.com/mosaix/mosaix/tree/main/docs"
+Repository = "https://github.com/mosaix/mosaix"
+Issues = "https://github.com/mosaix/mosaix/issues"
+Changelog = "https://github.com/mosaix/mosaix/blob/main/CHANGELOG.md"
+
+[project.scripts]
+mosaix = "mosaix.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mosaix"]
+
+[tool.hatch.build.targets.sdist]
+include = [
+    "src/mosaix",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "docs",
+    "examples",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "W"]
+ignore = ["E501"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
