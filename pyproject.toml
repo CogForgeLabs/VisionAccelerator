@@ -55,11 +55,11 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/mosaix/mosaix"
-Documentation = "https://github.com/mosaix/mosaix/tree/main/docs"
-Repository = "https://github.com/mosaix/mosaix"
-Issues = "https://github.com/mosaix/mosaix/issues"
-Changelog = "https://github.com/mosaix/mosaix/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/BARKEM-Cognitive-Industries/mosaix"
+Documentation = "https://github.com/BARKEM-Cognitive-Industries/mosaix/tree/main/docs"
+Repository = "https://github.com/BARKEM-Cognitive-Industries/mosaix"
+Issues = "https://github.com/BARKEM-Cognitive-Industries/mosaix/issues"
+Changelog = "https://github.com/BARKEM-Cognitive-Industries/mosaix/blob/main/CHANGELOG.md"
 
 [project.scripts]
 mosaix = "mosaix.cli:main"
